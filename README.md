@@ -10,7 +10,7 @@ verify that the platform heals itself automatically.
 
 ## 🌐 Live Demo
 
-▶️ **[Try the interactive control-room demo](file:///C:/Users/yash/Downloads/index.html)**
+▶️ **[Try the interactive control-room demo](https://yashdeshpandee.github.io/Auto-Healing-ECS-Platform-with-Chaos-Engineering/)**
 
 A self-contained simulation of the auto-healing loop — click **"inject chaos"**
 to watch a task get killed, an alarm fire, the Auto-Healer Lambda react, and a
@@ -18,7 +18,7 @@ replacement task spin back up to healthy, complete with a live MTTR timer and
 event log (same flow as `scripts/inject_chaos.sh`, running entirely in your
 browser, no AWS account required).
 
-![Demo preview](https://your-screenshot-url-here)
+![Demo preview](docs/demo.png)
 
 ---
 
